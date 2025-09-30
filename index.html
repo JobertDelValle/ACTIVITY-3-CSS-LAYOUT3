@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<head>
+    <title>CSS Layout 2</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.parent {
+    display: grid;
+    grid-template-columns: repeat(12, 50px);
+    grid-template-rows: repeat(12, 50px);
+    gap: 10px;
+    background-color: chocolate;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0.1);
+    margin-bottom: 20px;
+}
+    
+.div1 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    width: 100px; 
+    height: 100px;
+    border-radius: 50%;
+    background-color: indianred;
+    border: black;
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+.div2 {
+    grid-column: span 10 / span 10;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    background-color: darkolivegreen;
+    border-radius: 10;
+    border-color:  black;
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div3 {
+    grid-column: span 12 / span 12;
+    grid-row-start: 3;
+    background-color: cadetblue;
+    border-radius:10;
+    border-color: black;
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div4 {
+    grid-column: span 5 / span 5;
+    grid-row: span 7 / span 7;
+    grid-row-start: 4;
+    background-color: burlywood;
+    border-radius:10;
+    border-color: black;
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div5 {
+    grid-column: span 7 / span 7;
+    grid-row: span 7 / span 7;
+    grid-column-start: 6;
+    grid-row-start: 4;
+    background-color: cornflowerblue;
+    border-radius:10;
+    border-color: black;
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div6 {
+    grid-column: span 10 / span 10;
+    grid-row: span 2 / span 2;
+    grid-row-start: 11;
+    background-color: dimgrey;
+    border-radius:10;
+    border-color: black;
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.div7 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 11;
+    grid-row-start: 11;
+    width: 100px; 
+    height: 100px;
+    border-radius: 50%;
+    background-color: darkorchid;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+</style>
+
+<body>
+    <div class="parent">
+        <div class="div1">Newjeans</div>
+        <div class="div2">Minji</div>
+        <div class="div3">Hanni</div>
+        <div class="div4">Danielle</div>
+        <div class="div5">Haerin</div>
+        <div class="div6">Hyein</div>
+        <div class="div7">Bunnies</div>
+    </div>
+    
+</body>
+</head>
